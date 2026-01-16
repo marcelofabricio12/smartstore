@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartStore - Painel de Vendas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>SmartStore</h1>
+
+  <div class="container">
+
+    <h2>Cadastrar Produto</h2>
+    <input id="nome" placeholder="Nome do produto">
+    <input id="preco" type="number" placeholder="Preço">
+    <input id="quantidade" type="number" placeholder="Quantidade">
+    <button onclick="adicionarProduto()">Adicionar</button>
+
+    <h2>Produtos</h2>
+    <ul id="listaProdutos"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
